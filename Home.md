@@ -21,11 +21,11 @@ I’m looking for a helper to assist in taking down the equipment – please res
 This is all about kicad the electronics design suite. The tutorial will be given by Donovan Prince. 
 
 Kicad:
-• What is kicad
-• Initial setup and running.
-• The ‘hello world’ for kicad
-• How to take a design and get it fabricated. Choices and examples given.
-• Wrap up and next steps
+* What is kicad
+* Initial setup and running
+* The ‘hello world’ for kicad
+* How to take a design and get it fabricated. Choices and examples given
+* Wrap up and next steps
 
 For anyone enjoying this demo feel free to stay and hack away till 7:30
 Please make sure you bring a laptop running Linux! You learn better when you ‘do’ !!! 
